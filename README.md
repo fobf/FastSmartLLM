@@ -2,6 +2,7 @@
 
 **High-throughput async LLM client with Radix Prefix Caching, server-side constrained decoding, EWMA cascade failover, and a zero-token local validation gate.**
 
+[![PyPI version](https://img.shields.io/pypi/v/fast-smart-llm.svg)](https://pypi.org/project/fast-smart-llm/)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![CI](https://github.com/fobf/FastSmartLLM/actions/workflows/ci.yml/badge.svg)](https://github.com/fobf/FastSmartLLM/actions/workflows/ci.yml)
