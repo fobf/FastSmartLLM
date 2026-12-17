@@ -52,16 +52,14 @@ Most LLM wrappers focus on either schema retries (`instructor`), unified gateway
 
 ## 📦 Installation
 
-Install directly from GitHub (PyPI distribution planned after initial public release stabilization):
-
 ```bash
-pip install git+https://github.com/fobf/FastSmartLLM.git
+pip install fast-smart-llm
 ```
 
 Optional extras (`server`, `otel`):
 
 ```bash
-pip install "fast-smart-llm[server,otel] @ git+https://github.com/fobf/FastSmartLLM.git"
+pip install "fast-smart-llm[server,otel]"
 ```
 
 Or install in editable mode for local development:
