@@ -71,6 +71,9 @@ fast_smart_llm = ["py.typed"]
 [tool.ruff]
 target-version = "py311"
 
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
 [tool.ruff.lint.per-file-ignores]
 "src/fast_smart_llm/__init__.py" = ["F401"]
 
