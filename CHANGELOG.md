@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.4.1] - 2026-12-18
+
+### Changed
+- Refreshed PyPI package metadata and README so the PyPI project page documents `pip install fast-smart-llm` (instead of the pre-release GitHub install instructions).
+- Aligned the release tag with current `master`: SPDX license expression, PyPI Trusted Publisher workflow, and updated GitHub Actions.
+- Replaced a generic `C:/Projects/...` test fixture path with a neutral temporary path.
+
 ## [2.4.0] - 2026-12-17
 
 ### Added

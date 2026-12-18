@@ -81,7 +81,7 @@ from .agent import (
 from .partial import PartialChunk
 from .telemetry.otel import create_otel_hooks
 
-__version__ = "2.4.0"
+__version__ = "2.4.1"
 
 __all__ = [
     "__version__",

@@ -305,7 +305,7 @@ def test_path_security_reserved_device_names():
 def test_path_security_allow_absolute_false():
     validator = PathSecurityValidator(allow_absolute=False)
     # Absolute paths rejected
-    res_abs = validator.validate_path("C:/Projects/script.py")
+    res_abs = validator.validate_path("C:/tmp/script.py")
     assert res_abs.is_valid is False
     assert "allow_absolute=False" in res_abs.error_message
 
